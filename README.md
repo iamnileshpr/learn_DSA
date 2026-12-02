@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/iamnileshpr/learn_DSA/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/iamnileshpr/learn_DSA/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/iamnileshpr/learn_DSA/tree/master/0268-missing-number) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/iamnileshpr/learn_DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/iamnileshpr/learn_DSA/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Depth-First Search
 |  |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/iamnileshpr/learn_DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/iamnileshpr/learn_DSA/tree/master/0328-odd-even-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/iamnileshpr/learn_DSA/tree/master/0725-split-linked-list-in-parts) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/iamnileshpr/learn_DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Simulation
 |  |
 | ------- |
